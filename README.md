@@ -47,8 +47,8 @@ python main.py
 The program creates an `outputs/` directory and writes:
 
 - `summary_metrics.csv` — tidy summary: one row per test length and metric
-- `repetition_metrics.csv` — one row per repetition and test length, with readable column names
-- `results_readable.xlsx` — formatted Excel workbook with filters, frozen headers, and separate Summary / All repetitions sheets
+- `repetition_metrics.csv` — one row per repetition and test length
+- `results.xlsx` —  All repetitions sheets
 - `reliability_vs_length.png`
 - `parallel_form_comparison.png`
 
